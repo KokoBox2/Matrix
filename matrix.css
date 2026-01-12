@@ -1,0 +1,31 @@
+table {
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+.even {
+    background-color: lightgreen;
+}
+
+.prime{
+    color: magenta;
+    font-weight: bold;
+}
+.legkis{
+    background-color: green;
+    font-weight: bold;
+    color: white;
+}
+.legnagy{
+    background-color: red;
+    font-weight: bold;
+    color: white;
+}
+.gyakori{
+    background-color: blue;
+    color: white;
+}
+
