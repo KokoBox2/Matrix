@@ -32,19 +32,19 @@ class Helper
         return $ossz;
     }
     static function haromossz($be){
-        $ossz=0;
+        $harromaloszto=0;
         for ($i=0;$i<count($be);$i++){
             for ($j=0;$j<count($be[$i]);$j++){
                 if ((int)$be[$i][$j]%3==0)
-                $ossz+=(int)$be[$i][$j];
+                $harromaloszto+=(int)$be[$i][$j];
             }
             
         }
         
-        return $ossz;
+        return $harromaloszto;
     }
     static function small($be){
-        $legkis=999999;
+        $legkis=100;
         for ($i=0;$i<count($be);$i++){
             for ($j=0;$j<count($be[$i]);$j++){
                 if ((int)$be[$i][$j]<$legkis)
@@ -55,8 +55,8 @@ class Helper
         
         return $legkis;
     }
-    static function smaller($be){
-        $min=999999;
+    static function rowsmall($be){
+        $min=100;
         for ($i=0;$i<count($be);$i++){
             for ($j=0;$j<count($be[$i]);$j++){
                 if ((int)$be[$i][$j]>self::small($be)&&$min>(int)$be[$i][$j])
@@ -79,7 +79,7 @@ class Helper
         
         return $big;
     }
-    static function bigger($be){
+    static function rowbig($be){
         $max=0;
         for ($i=0;$i<count($be);$i++){
             for ($j=0;$j<count($be[$i]);$j++){
